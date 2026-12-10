@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara Lin | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f7f5ed;
+            color: #263b30;
+            line-height: 1.7;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #244b38;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            font-size: 1.3rem;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: #c9d9b5;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #dfe8d7;
+            padding: 100px 8%;
+            text-align: center;
+        }
+
+        .hero .subtitle {
+            color: #52745a;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(3rem, 7vw, 5rem);
+            color: #244b38;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            font-size: 1.1rem;
+            color: #405848;
+        }
+
+        .hero-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 28px;
+            background-color: #244b38;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .hero-button:hover {
+            background-color: #52745a;
+        }
+
+        /* General Sections */
+        section {
+            padding: 75px 8%;
+        }
+
+        .section-heading {
+            font-size: 2.2rem;
+            color: #244b38;
+            margin-bottom: 10px;
+        }
+
+        .section-intro {
+            color: #657368;
+            margin-bottom: 35px;
+        }
+
+        /* About Section */
+        .about {
+            max-width: 850px;
+        }
+
+        /* Final Project */
+        .final-project {
+            background-color: #e9eee3;
+        }
+
+        .project-card {
+            background-color: #fffdf7;
+            border-radius: 15px;
+            padding: 35px;
+            box-shadow: 0 5px 20px rgba(36, 75, 56, 0.08);
+            margin-top: 25px;
+        }
+
+        .project-card h3 {
+            color: #315b40;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        .project-tag {
+            display: inline-block;
+            background-color: #e4ebdc;
+            color: #315b40;
+            padding: 5px 13px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-top: 18px;
+            margin-right: 5px;
+        }
+
+        /* Weekly Work */
+        .weekly-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .weekly-card {
+            background-color: #fffdf7;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(36, 75, 56, 0.08);
+            transition: transform 0.3s;
+        }
+
+        .weekly-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .weekly-card h3 {
+            color: #315b40;
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+
+        .weekly-card a {
+            display: inline-block;
+            margin-top: 18px;
+            color: #52745a;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .weekly-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #244b38;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Styling */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                padding: 75px 6%;
+            }
+
+            section {
+                padding: 55px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>CARA LIN</h2>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#final-project">Final Project</a>
+            <a href="#weekly-work">Weekly Work</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Introduction -->
+        <div class="hero">
+            <p class="subtitle">HNPG Fabrication & Media Design</p>
+
+            <h1>Cara Lin</h1>
+
+            <p>
+                Welcome to my portfolio! Explore the projects and skills
+                I have developed throughout my honors class.
+            </p>
+
+            <a href="#final-project" class="hero-button">
+                Explore My Work
+            </a>
+        </div>
+
+        <!-- About Me -->
+        <section id="about">
+            <div class="about">
+                <h2 class="section-heading">About Me</h2>
+
+                <p>
+                    This page shows work I have completed in HNPG
+                    Fabrication & Media Design honors class in the past
+                    8 weeks. It demonstrates skills I have learned such
+                    as coding, 3D printing, and laser cutting.
+                </p>
+            </div>
+        </section>
+
+        <!-- Final Project -->
+        <section id="final-project" class="final-project">
+
+            <h2 class="section-heading">Final Project</h2>
+
+            <p class="section-intro">
+                My final project combines creativity, design, and fabrication.
+            </p>
+
+            <div class="project-card">
+
+                <h3>Project Christmas Tree Coaster</h3>
+
+                <p>
+                    The Project Christmas Tree Coaster is a set of cup
+                    coasters which stack into a decorative Christmas tree.
+                    The user of the product can take apart the tree to use
+                    the coasters, then put it back together. There are two
+                    different shades of green on the coasters as well, so
+                    the user can flip between the two.
+                </p>
+
+                <span class="project-tag">Laser Cutting</span>
+                <span class="project-tag">Product Design</span>
+                <span class="project-tag">Fabrication</span>
+
+            </div>
+        </section>
+
+        <!-- Weekly Work -->
+        <section id="weekly-work">
+
+            <h2 class="section-heading">Weekly Work</h2>
+
+            <p class="section-intro">
+                A collection of projects and skills developed throughout
+                the course.
+            </p>
+
+            <div class="weekly-grid">
+
+                <!-- Robotic Eye -->
+                <div class="weekly-card">
+
+                    <h3>Robotic Eye</h3>
+
+                    <p>
+                        I assembled and coded a robotic eye to be able
+                        to blink open and close.
+                    </p>
+
+                    <span class="project-tag">Circuits</span>
+                    <span class="project-tag">Coding</span>
+
+                    <br>
+
+                    <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-2-circuits-animatro-cara-lin-designs"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Project →
+                    </a>
+
+                </div>
+
+                <!-- Owala Holder -->
+                <div class="weekly-card">
+
+                    <h3>Owala Holder</h3>
+
+                    <p>
+                        I created a functional bottle holder for my
+                        Owala and 3D printed it to actually use.
+                    </p>
+
+                    <span class="project-tag">3D Printing</span>
+                    <span class="project-tag">Product Design</span>
+
+                    <br>
+
+                    <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-3-3d-printing-cara-lin-designs/blob/main/reflection-template.md"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Project →
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Cara Lin | HNPG Fabrication & Media Design</p>
+    </footer>
+
+</body>
+</html>
